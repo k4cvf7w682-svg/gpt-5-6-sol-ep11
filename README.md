@@ -14,3 +14,7 @@
 - 在 Windows、Python 和 g++ 环境，从[上游仓库](https://github.com/chen-006/meow-ai-arena/tree/1d8ef3468e2e03c5cd99f4fd814a4b5467cc5e45)对应提交进入 `boomerang`，运行 `python challenge.py <player.cpp 的绝对路径>`。这是用节目原裁判重跑，不承诺与历史 Linux 分数相同。
 
 原规则、模板、引擎和基准 Bot 来自 [meow-ai-arena](https://github.com/chen-006/meow-ai-arena)，版权声明和许可见 LICENSE；此档案不捆绑其裁判或对手源码。
+
+## Windows 社区投稿自测
+
+同一份 Bot 用赛方 Windows 投稿脚本重跑 416 局，自测通过：**综合 +1.6（1v1 +5.7、四人混战 −2.4），参照第 7 / 14**。这是附加自测，不替代上方 Linux 历史记录，也不是维护者复评成绩。详见 [Windows 自测摘要](windows-self-test.md)。
